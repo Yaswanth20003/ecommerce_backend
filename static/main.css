@@ -1,0 +1,307 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background: #e0f2fe;  
+    color: #1f2937;     
+    line-height: 1.6;
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;  
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+h1, h2, h3 {
+    color: #1e3a8a;  
+    margin-bottom: 20px;
+}
+
+
+nav {
+    background: #1e3a8a; 
+    padding: 15px 30px;
+    border-radius: 0 0 15px 15px;
+    margin-bottom: 25px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1e3a8a;  
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #22d3ee; 
+    color: #0f172a;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #1e3a8a;
+    color: #f0f9ff;
+    margin-top: 40px;
+    border-radius: 15px 15px 0 0;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form textarea, form select {
+    padding: 12px;
+    border: 1px solid #93c5fd;  
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+    background: #f0f9ff; 
+    color: #1e3a8a;
+}
+
+form input:focus, form textarea:focus, form select:focus {
+    border-color: #22d3ee;  
+    outline: none;
+}
+
+form button {
+    padding: 12px 20px;
+    background: #10b981; 
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    background: #047857; 
+}
+
+a {
+    color: #3b82f6;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    padding: 15px 20px;
+    background: #f0f9ff;  
+    color: #1e3a8a;        
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+ul li:hover {
+    background: #dbeafe;  
+}
+
+
+a[href*="add"] {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 18px;
+    background: #22c55e; 
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a[href*="add"]:hover {
+    background: #15803d; 
+} */
+
+/* main.css - Vibrant Contrast Theme */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background: #e0f2fe;  /* soft blue background */
+    color: #1f2937;       /* dark text */
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;  /* white container */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #1e3a8a;  /* deep blue for headings */
+    margin-bottom: 20px;
+}
+
+/* Navbar */
+nav {
+    background: #1e3a8a;  /* dark blue/navy */
+    padding: 15px 30px;
+    border-radius: 0 0 15px 15px;
+    margin-bottom: 25px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1e3a8a;  /* light text */
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #22d3ee; /* cyan hover */
+    color: #0f172a;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #1e3a8a;
+    color: #f0f9ff;
+    margin-top: 40px;
+    border-radius: 15px 15px 0 0;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form textarea, form select {
+    padding: 12px;
+    border: 1px solid #93c5fd;  /* blue border for inputs */
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+    background: #f0f9ff;  /* very light blue background */
+    color: #1e3a8a;
+}
+
+form input:focus, form textarea:focus, form select:focus {
+    border-color: #22d3ee;  /* cyan focus */
+    outline: none;
+}
+
+/* Buttons */
+form button {
+    padding: 12px 20px;
+    background: #10b981;  /* green button */
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    background: #047857; /* darker green */
+}
+
+/* Links */
+a {
+    color: #3b82f6; /* bright blue links */
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #1d4ed8; /* darker blue on hover */
+    text-decoration: underline;
+}
+
+/* Product & User Lists */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    padding: 15px 20px;
+    background: #f0f9ff;   /* light blue */
+    color: #1e3a8a;        /* dark blue text */
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+ul li:hover {
+    background: #dbeafe;  /* brighter blue on hover */
+}
+
+/* Add Product/User links */
+a[href*="add"] {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 18px;
+    background: #22c55e;  /* bright green */
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a[href*="add"]:hover {
+    background: #15803d; /* darker green */
+}

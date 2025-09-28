@@ -1,0 +1,16 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="{% static 'main.css' %}">
+</head>
+<body>
+    {% include 'website/includes/navbar.html' %}
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+    {% include 'website/includes/footer.html' %}
+</body>
+</html>

@@ -1,0 +1,13 @@
+<nav>
+  <ul>
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'product_list' %}">Products</a></li>
+    <li><a href="{% url 'user_list' %}">Users</a></li>
+    <li><a href="{% url 'cart' %}">Cart</li>
+
+    {% if user.is_authenticated %}
+      <li><a href="{% url 'logout' %}">Logout</a></li>
+   
+    {% endif %}
+  </ul>
+</nav>
